@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Grenoire_Catharsis",
+			"Path": "..\\Source\\Grenoire_Catharsis.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "Grenoire_CatharsisEditor",
+			"Path": "..\\Source\\Grenoire_CatharsisEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}
